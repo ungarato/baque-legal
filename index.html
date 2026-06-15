@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade — Baque</title>
+<style>
+  :root {
+    --bg: #0D0F12;
+    --surface: #161A22;
+    --text-primary: #F1F3F5;
+    --text-secondary: #9BA3AF;
+    --accent: #6DBFA7;
+    --divider: #2A2F38;
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+  }
+  h1 {
+    font-size: 26px;
+    margin-bottom: 4px;
+  }
+  .updated {
+    color: var(--text-secondary);
+    font-size: 13px;
+    margin-bottom: 32px;
+  }
+  h2 {
+    font-size: 18px;
+    color: var(--accent);
+    margin-top: 36px;
+    border-top: 1px solid var(--divider);
+    padding-top: 24px;
+  }
+  h3 {
+    font-size: 15px;
+    margin-top: 20px;
+    margin-bottom: 6px;
+  }
+  p, li {
+    color: var(--text-primary);
+    font-size: 15px;
+  }
+  ul {
+    padding-left: 22px;
+  }
+  .card {
+    background: var(--surface);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 12px 0;
+  }
+  .muted {
+    color: var(--text-secondary);
+    font-size: 13px;
+  }
+  a { color: var(--accent); }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--divider);
+    vertical-align: top;
+  }
+  th { color: var(--text-secondary); font-weight: 600; }
+  footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid var(--divider);
+    color: var(--text-secondary);
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Política de Privacidade do Baque</h1>
+  <p class="updated">Última atualização: 15 de junho de 2026</p>
+
+  <p>
+    O Baque é um aplicativo que ajuda você a ter mais consciência sobre o tempo
+    gasto em redes sociais de vídeos curtos (Instagram Reels e TikTok) e a
+    construir hábitos mais saudáveis de uso do celular. Esta política explica,
+    de forma simples e direta, quais dados o app acessa, como eles são usados
+    e o que <strong>nunca</strong> é feito com eles.
+  </p>
+
+  <h2>1. Resumo rápido</h2>
+  <div class="card">
+    <ul>
+      <li>O Baque <strong>não lê, grava ou armazena</strong> o conteúdo das suas
+      conversas, fotos, vídeos, comentários ou qualquer texto exibido na tela.</li>
+      <li>A contagem de Reels/TikTok é feita <strong>inteiramente no seu
+      aparelho</strong> e não é enviada para nenhum servidor.</li>
+      <li>O app não é financiado por anúncios e não vende dados a terceiros.</li>
+      <li>Você pode excluir sua conta e seus dados a qualquer momento.</li>
+    </ul>
+  </div>
+
+  <h2>2. Quais dados o Baque acessa e por quê</h2>
+
+  <h3>2.1 Conta Google (login)</h3>
+  <p>
+    Para você não perder seu progresso, o Baque usa o login do Google
+    (via Firebase Authentication) para identificar sua conta. Coletamos
+    apenas o <strong>nome, e-mail e foto de perfil</strong> associados à
+    conta Google escolhida. Esses dados são usados exclusivamente para
+    autenticação e ficam armazenados nos servidores do Firebase (Google),
+    sob as políticas de segurança do próprio Google.
+  </p>
+
+  <h3>2.2 Serviço de Acessibilidade (contagem de Reels/TikTok)</h3>
+  <p>
+    Esta é a permissão mais sensível do app, então explicamos em detalhe:
+  </p>
+  <div class="card">
+    <table>
+      <tr><th>O que o Baque FAZ</th><th>O que o Baque NUNCA faz</th></tr>
+      <tr>
+        <td>Observa apenas o <em>Instagram</em> e o <em>TikTok</em> — o
+        serviço é configurado para não receber nenhum evento de qualquer
+        outro aplicativo (WhatsApp, bancos, e-mails, etc.).</td>
+        <td>Não acessa conteúdo de outros apps, sob nenhuma circunstância.</td>
+      </tr>
+      <tr>
+        <td>Detecta apenas dois tipos de evento: <em>"a tela rolou"</em> e
+        <em>"a janela/tela mudou"</em>.</td>
+        <td>Não captura digitação, não lê campos de texto, não tira
+        screenshots.</td>
+      </tr>
+      <tr>
+        <td>Verifica o <em>identificador técnico</em> do elemento na tela
+        (algo como <code>clips_viewer_container</code>) para saber se você
+        está no carrossel de vídeos curtos.</td>
+        <td>Não lê nomes de usuário, legendas, comentários, mensagens ou
+        imagens.</td>
+      </tr>
+      <tr>
+        <td>Guarda um contador numérico (quantos vídeos você assistiu) e o
+        horário, <strong>somente no armazenamento local do seu
+        aparelho</strong>.</td>
+        <td>Não envia esses contadores para a internet nem para os
+        desenvolvedores do Baque.</td>
+      </tr>
+    </table>
+  </div>
+  <p class="muted">
+    Em termos técnicos: o serviço de acessibilidade é restrito por configuração
+    do sistema Android (<code>packageNames</code> e <code>accessibilityEventTypes</code>)
+    aos pacotes do Instagram e do TikTok, e processa apenas
+    <code>viewIdResourceName</code> (IDs de elementos de interface), nunca o
+    conteúdo textual ou visual da tela.
+  </p>
+
+  <h3>2.3 Agenda/Calendário do dispositivo</h3>
+  <p>
+    Se você usar a função de Agenda/Tarefas do Baque, o app solicita acesso
+    ao calendário do seu celular para criar, exibir ou atualizar compromissos
+    que você mesmo cria dentro do app. Esses dados ficam no calendário do seu
+    dispositivo (Google Agenda ou app de calendário equivalente) e não são
+    enviados a servidores do Baque.
+  </p>
+
+  <h3>2.4 Dados de uso e estatísticas (Firebase Analytics)</h3>
+  <p>
+    Usamos o Firebase Analytics para entender, de forma agregada e anônima,
+    como as pessoas usam o app — por exemplo, se preferem ler um artigo ou
+    fazer uma pausa de 15 minutos durante uma intervenção, ou se mudaram o
+    limite de vídeos. Isso nos ajuda a melhorar o aplicativo. Esses eventos
+    não incluem o conteúdo de telas do Instagram/TikTok nem informações
+    pessoais identificáveis além do identificador padrão de instalação do app.
+  </p>
+  <p class="muted">Exemplos de eventos coletados: escolha feita durante uma
+  intervenção, alteração do limite de vídeos, exportação do relatório
+  semanal, ativação/desativação do app.</p>
+
+  <h3>2.5 Conteúdo de leitura durante as intervenções</h3>
+  <p>
+    Quando você atinge o limite de vídeos e escolhe "ler um artigo", o Baque
+    busca um texto curto em fontes jornalísticas públicas (RSS) relacionadas
+    aos seus interesses (ex.: tecnologia, saúde, história, filosofia). Essa
+    busca é feita diretamente do seu aparelho para o site de origem da
+    notícia — o Baque não opera servidores intermediários nem registra quais
+    artigos você leu.
+  </p>
+
+  <h2>3. Compartilhamento de dados</h2>
+  <p>O Baque não vende, aluga ou compartilha seus dados pessoais com terceiros
+  para fins de publicidade. Os únicos terceiros envolvidos são:</p>
+  <ul>
+    <li><strong>Google / Firebase</strong> — provedor de infraestrutura para
+    login (Authentication) e estatísticas de uso (Analytics), sob as
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">políticas
+    de privacidade do Google</a>.</li>
+    <li><strong>Veículos de notícia (RSS)</strong> — quando você opta por ler
+    um artigo durante uma intervenção, seu aparelho acessa diretamente o site
+    da fonte (ex.: Canaltech, Olhar Digital, etc.), sujeito à política de
+    privacidade desses sites.</li>
+  </ul>
+
+  <h2>4. Armazenamento e segurança</h2>
+  <p>
+    Contadores, preferências e histórico de uso ficam salvos localmente no
+    seu aparelho (armazenamento privado do app). Dados de conta (nome, e-mail,
+    foto) ficam protegidos pelos servidores do Firebase Authentication, com
+    criptografia em trânsito (HTTPS/TLS).
+  </p>
+
+  <h2>5. Seus direitos (LGPD)</h2>
+  <p>
+    De acordo com a Lei Geral de Proteção de Dados (LGPD), você pode, a
+    qualquer momento:
+  </p>
+  <ul>
+    <li>Solicitar a exclusão da sua conta e de todos os dados associados;</li>
+    <li>Solicitar uma cópia dos dados que mantemos sobre você;</li>
+    <li>Revogar a permissão de Acessibilidade ou de Calendário nas
+    configurações do Android, a qualquer momento, sem precisar desinstalar
+    o app;</li>
+    <li>Desinstalar o app, o que apaga imediatamente todos os dados
+    armazenados localmente.</li>
+  </ul>
+  <p>Para exercer esses direitos, envie um e-mail para o endereço de contato
+  abaixo.</p>
+
+  <h2>6. Crianças e adolescentes</h2>
+  <p>
+    O Baque não é direcionado a crianças menores de 13 anos e não coleta
+    intencionalmente dados desse público.
+  </p>
+
+  <h2>7. Alterações nesta política</h2>
+  <p>
+    Podemos atualizar esta política eventualmente para refletir mudanças no
+    app. A data da última atualização sempre estará no topo desta página.
+    Alterações relevantes serão comunicadas dentro do aplicativo.
+  </p>
+
+  <h2>8. Contato</h2>
+  <p>
+    Dúvidas, solicitações de exclusão de dados ou qualquer outra questão
+    sobre privacidade podem ser enviadas para:
+    <a href="mailto:gustavo@baliza.ai">gustavo@baliza.ai</a>
+  </p>
+
+  <footer>
+    Baque — Política de Privacidade · v1.0
+  </footer>
+
+</div>
+</body>
+</html>
